@@ -263,6 +263,10 @@
     .speak-photo figcaption { font-size: 11px; color: #aaa; margin-top: 5px; line-height: 1.3; }
     .topics-section { clear: both; }
     @media (max-width: 720px) { .speak-photo { float: none; margin: 0 auto 18px; } }
+    /* photo as a full-width banner */
+    .speak-photo { float: none; width: 100%; margin: 0 0 22px; }
+    .speak-photo img { width: 100%; height: auto; aspect-ratio: 2.5; object-fit: cover; object-position: center 15%; display: block; border-radius: 2px; }
+    @media (max-width: 720px) { .speak-photo { float: none; margin: 0 0 18px; } .speak-photo img { aspect-ratio: 1.8; } }
   </style>
 </head>
 <body>
@@ -283,10 +287,11 @@
   <h1 class="page-heading">Speaking</h1>
   <p class="page-subhead">Keynotes &middot; Workshops &middot; Executive programmes</p>
 
+  <figure class="speak-photo">
+    <img src="iris-talk-yellow.jpg" alt="Iris Schneider giving a talk" />
+  </figure>
+
   <div class="intro-block">
-    <figure class="speak-photo">
-      <img src="iris-talk.jpg" alt="Iris Schneider giving a talk" />
-    </figure>
     <p>I am Full Professor of Social and Organizational Psychology at the University of Cologne. Before moving into academia, I worked for several years as a trainer and consultant in the Netherlands, and that experience shapes how I teach and how I work with organisations.</p>
 
     <p>My research asks what happens when people encounter conflicting evidence or competing values, and how that shapes the way decisions are made and leaders are judged. I hold a Research Fellowship at the USC Mind and Society Center in Los Angeles and sit on the executive board of the <a href="https://cseb.uni-koeln.de/en/" style="color:inherit;">Center for Social and Economic Behavior (CSEB)</a>. I am a member of the Excellence Cluster <a href="https://econtribute.de" style="color:inherit;">ECONtribute</a>.</p>
@@ -318,7 +323,7 @@
       </li>
       <li>
         Radio interview on the benefits of indecision
-        <div class="commentary-meta">SWR (S&uuml;dwestrundfunk), January 2023</div>
+        <div class="commentary-meta">SWR3, January 2022</div>
       </li>
       <li>
         <a href="http://opinionsciencepodcast.com/episode/ambivalence-with-iris-schneider/" target="_blank" style="color:inherit;">Ambivalence, with Iris Schneider</a>
