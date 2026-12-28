@@ -176,6 +176,15 @@
     .section-title { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E8B84B; margin: 26px 0 10px; clear: both; }
     .home-hero-text p, .home-body p { margin-bottom: 14px; line-height: 1.7; }
     .profile-links { margin-top: 22px; }
+    /* flush two-column hero: photo as tall as the text */
+    .home-hero { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: stretch; margin-bottom: 6px; }
+    .hero-photo-wrap { float: none; width: auto; margin: 6px 0; aspect-ratio: auto; display: block; position: relative; }
+    .hero-photo-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+    .home-hero-text p:last-child { margin-bottom: 0; }
+    @media (max-width: 720px) {
+      .home-hero { grid-template-columns: 1fr; }
+      .hero-photo-wrap { height: 300px; max-width: 280px; margin: 0 auto 20px; }
+    }
   </style>
 </head>
 <body>
@@ -196,14 +205,15 @@
   <p style="text-align:center;font-size:14px;letter-spacing:0.06em;color:#888;margin-top:-28px;margin-bottom:36px;text-transform:uppercase;">Professor for Social and Organisational Psychology &nbsp;&middot;&nbsp; University of Cologne</p>
 
   <div class="home-hero">
-    <div class="hero-photo-wrap">
-      <img src="iris.jpg?v=2" alt="Dr. Iris K. Schneider" />
-    </div>
 
     <div class="home-hero-text">
       <p>Life is complicated: few topics are black and white, values compete, and people are not all good or all bad. These mixed reactions can cause ambivalence. I study when this ambivalence is a hindrance, when it can be harnessed, and what makes the difference.</p>
 
       <p>With my team at the University of Cologne, I look at how ambivalence shapes decisions and how it affects trust between people, and at what it does in organisations, from the relationship between leaders and employees to well-being at work. Before academia I worked for several years in industry in the Netherlands, in assessment and recruitment consulting and in training and quality assurance at an internet provider. My experience outside academia as a trainer and consultant shapes my research and teaching.</p>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <img src="iris.jpg?v=2" alt="Dr. Iris K. Schneider" />
     </div>
 
   </div>
