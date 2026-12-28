@@ -185,6 +185,9 @@
       .home-hero { grid-template-columns: 1fr; }
       .hero-photo-wrap { height: 300px; max-width: 280px; margin: 0 auto 20px; }
     }
+    .photo-credit { position: absolute; right: 0; bottom: -20px; font-size: 11px; color: #aaa; white-space: nowrap; }
+    .home-hero { margin-bottom: 24px; }
+    @media (max-width: 720px) { .hero-photo-wrap { margin-bottom: 34px; } }
   </style>
 </head>
 <body>
@@ -214,6 +217,7 @@
 
     <div class="hero-photo-wrap">
       <img src="iris.jpg?v=2" alt="Dr. Iris K. Schneider" />
+      <span class="photo-credit">Photo: Jana Bauch / Universit&auml;t zu K&ouml;ln</span>
     </div>
 
   </div>
