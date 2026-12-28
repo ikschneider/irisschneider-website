@@ -267,6 +267,16 @@
     .speak-photo { float: none; width: 100%; margin: 0 0 22px; }
     .speak-photo img { width: 100%; height: auto; aspect-ratio: 2.5; object-fit: cover; object-position: center 15%; display: block; border-radius: 2px; }
     @media (max-width: 720px) { .speak-photo { float: none; margin: 0 0 18px; } .speak-photo img { aspect-ratio: 1.8; } }
+    /* talk photo beside the teaching text, same height as the text */
+    .teach-grid { display: grid; grid-template-columns: 1fr 280px; gap: 36px; align-items: stretch; }
+    .teach-grid .intro-block p:last-child { margin-bottom: 0; }
+    .speak-photo { float: none; width: auto; margin: 5px 0; position: relative; }
+    .speak-photo img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 36% center; border-radius: 2px; }
+    @media (max-width: 720px) {
+      .teach-grid { grid-template-columns: 1fr; gap: 16px; }
+      .speak-photo { height: 260px; margin: 0; }
+      .speak-photo img { aspect-ratio: auto; }
+    }
   </style>
 </head>
 <body>
@@ -287,10 +297,6 @@
   <h1 class="page-heading">Speaking</h1>
   <p class="page-subhead">Keynotes &middot; Workshops &middot; Executive programmes</p>
 
-  <figure class="speak-photo">
-    <img src="iris-talk-yellow.jpg" alt="Iris Schneider giving a talk" />
-  </figure>
-
   <div class="intro-block">
     <p>I am Full Professor of Social and Organizational Psychology at the University of Cologne. Before moving into academia, I worked for several years as a trainer and consultant in the Netherlands, and that experience shapes how I teach and how I work with organisations.</p>
 
@@ -300,12 +306,17 @@
   <!-- Topics -->
   <div class="topics-section">
     <div class="section-title">Teaching and training</div>
+    <div class="teach-grid">
     <div class="intro-block" style="margin-bottom:0;">
       <p>At the University of Cologne I teach <em>Global Leadership</em> and <em>Organisational Psychology</em>; I also teach Global Leadership in <em>CEMS</em>, the international business school network. In 2026 I developed and ran <em>Leading for Growth</em>, a one-day seminar on self-leadership built on exercises and peer coaching.</p>
 
       <p>Before academia I worked as a trainer and consultant in the Netherlands. I delivered management training for companies, some of it existing programmes and some designed to order, and ran targeted courses for consultants on giving feedback and on interviewing with the STAR method.</p>
 
       <p>My talks draw on my research on ambivalence: why mixed feelings slow decisions down, and when showing them makes a leader more trusted.</p>
+    </div>
+    <figure class="speak-photo">
+      <img src="iris-smile.jpg" alt="Iris Schneider giving a talk" />
+    </figure>
     </div>
   </div>
 
